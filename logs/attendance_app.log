@@ -1,0 +1,278 @@
+2026-05-16 14:00:23,245 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 14:04:39,550 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 14:05:30,014 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 14:05:33,986 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 14:05:34,360 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 14:08:10,440 [INFO] app.main: User logged out
+2026-05-16 14:08:12,091 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 14:08:12,437 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 14:15:40,565 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 14:15:44,954 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 14:15:45,409 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 14:35:22,517 [INFO] app.main: User logged out
+2026-05-16 14:35:22,538 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "c:\Users\Rady.Y.PNC\Documents\test\ui\app_shell.py", line 92, in cleanup
+    page.cleanup()
+    ~~~~~~~~~~~~^^
+  File "c:\Users\Rady.Y.PNC\Documents\test\ui\scanner_view.py", line 303, in cleanup
+    self.preview_label.configure(image=None, text="Camera preview will appear here")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rady.Y.PNC\AppData\Local\Programs\Python\Python313\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 206, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rady.Y.PNC\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1822, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rady.Y.PNC\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1812, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage229" doesn't exist
+2026-05-16 14:35:24,102 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 14:35:24,758 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 14:45:56,008 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 14:45:57,589 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 14:45:58,096 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 15:00:04,213 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 15:00:07,815 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 15:00:08,363 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 15:05:36,559 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 15:05:38,233 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 15:05:38,709 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 15:06:10,245 [INFO] app.main: User logged out
+2026-05-16 15:21:51,675 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 15:21:54,407 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 15:21:54,876 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-16 15:24:11,422 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-16 15:24:13,092 [INFO] app.main: User admin logged in with role Admin
+2026-05-16 15:24:13,622 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\Rady.Y.PNC\Documents\test\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:18:30,717 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-05-23 09:18:46,354 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:18:46,917 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:26:12,138 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: Unable to import dependency onnxruntime. 
+2026-05-23 09:26:15,659 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:26:16,382 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:27:01,028 [WARNING] matplotlib.font_manager: Matplotlib is building the font cache; this may take a moment.
+2026-05-23 09:27:02,835 [INFO] matplotlib.font_manager: generated new fontManager
+2026-05-23 09:27:38,974 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:27:39,531 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:32:09,266 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:32:09,933 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:39:09,646 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:39:10,177 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 09:41:10,472 [INFO] app.main: User logged out
+2026-05-23 09:41:13,280 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 09:41:13,778 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 16:04:02,316 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 16:04:03,008 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-23 16:06:07,053 [INFO] app.main: User logged out
+2026-05-23 16:06:07,068 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\ui\app_shell.py", line 92, in cleanup
+    page.cleanup()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\ui\scanner_view.py", line 307, in cleanup
+    self.preview_label.configure(image=None, text="Camera preview will appear here")
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\.venv\Lib\site-packages\customtkinter\windows\widgets\ctk_label.py", line 206, in configure
+    self._label.configure(text=self._text)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\U-ser\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1828, in configure
+    return self._configure('configure', cnf, kw)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\U-ser\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1812, in _configure
+    self.tk.call(_flatten((self._w, cmd)) + self._options(cnf))
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: image "pyimage165" doesn't exist
+2026-05-23 16:06:08,511 [INFO] app.main: User admin logged in with role Admin
+2026-05-23 16:06:09,112 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-27 22:26:31,422 [INFO] app.main: User admin logged in with role Admin
+2026-05-27 22:26:31,892 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-27 22:48:30,653 [INFO] app.main: User admin logged in with role Admin
+2026-05-27 22:48:31,100 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-27 22:53:25,993 [INFO] app.main: User admin logged in with role Admin
+2026-05-27 22:53:26,431 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 08:58:31,748 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 08:58:32,194 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 09:08:25,031 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 09:08:25,694 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 09:10:57,201 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 09:10:57,832 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 09:15:39,672 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 09:15:40,325 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 09:22:29,492 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 09:22:30,127 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 10:12:07,948 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 10:12:08,506 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-05-30 20:05:04,392 [INFO] app.main: User admin logged in with role Admin
+2026-05-30 20:05:05,949 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-06-05 21:30:10,240 [INFO] app.main: User admin logged in with role Admin
+2026-06-05 21:30:11,584 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-06-20 08:52:02,548 [INFO] app.main: User admin logged in with role Admin
+2026-06-20 08:52:03,931 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-06-20 08:55:34,612 [INFO] app.main: User logged out
+2026-06-20 08:59:58,385 [INFO] app.main: User admin logged in with role Admin
+2026-06-20 08:59:59,154 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-06-20 09:05:20,978 [INFO] app.main: User admin logged in with role Admin
+2026-06-20 09:05:21,829 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "C:\Users\U-ser\Desktop\aga-class-attendance\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'

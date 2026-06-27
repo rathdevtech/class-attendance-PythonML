@@ -1,0 +1,11 @@
+customtkinter>=5.2.2
+opencv-python>=4.10.0
+numpy>=2.1.0
+pandas>=2.2.3
+openpyxl>=3.1.5
+Pillow>=11.0.0
+reportlab>=4.2.5
+
+# Optional high-accuracy engine. On some environments, especially Python 3.13,
+# installation may require extra system packages or a Python 3.11/3.12 runtime.
+insightface>=0.7.3

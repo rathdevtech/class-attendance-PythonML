@@ -1,0 +1,4 @@
+student_id,full_name,gender,date_of_birth,class_name,major_name,academic_year,phone_number,email,address
+STU0001,Alice Johnson,Female,2006-02-15,CS-101,Computer Science,2025/2026,5550101,alice.johnson@example.com,12 North Street
+STU0002,Ben Carter,Male,2005-11-06,CS-101,Computer Science,2025/2026,5550102,ben.carter@example.com,48 Hill Road
+STU0003,Chloe Davis,Female,2006-07-19,EE-101,Electrical Engineering,2025/2026,5550103,chloe.davis@example.com,91 River Avenue
