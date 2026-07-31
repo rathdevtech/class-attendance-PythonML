@@ -2,14 +2,15 @@ from __future__ import annotations
 
 from datetime import datetime
 import tkinter as tk
-from tkinter import messagebox
 
 import customtkinter as ctk
 import cv2
 from PIL import Image
 
 from ui.base import PageFrame
+from ui.dialogs import show_error, show_info, show_warning
 from ui.widgets import DataTable, MetricCard
+
 
 
 class ScannerPage(PageFrame):
@@ -125,12 +126,12 @@ class ScannerPage(PageFrame):
 
     def start_session(self) -> None:
         if self.running:
-            messagebox.showinfo("Session already running", "The attendance session is already active.")
+            show_info(self, "Session already running", "The attendance session is already active.")
             return
         class_name = self.class_var.get().strip()
         subject = self.subject_var.get().strip()
         if not class_name or not subject:
-            messagebox.showwarning("Missing details", "Please select a class and enter a subject.")
+            show_warning(self, "Missing information", "Please choose a class and enter a subject name.")
             return
 
         try:
@@ -144,7 +145,7 @@ class ScannerPage(PageFrame):
                 notes=self.notes_var.get().strip(),
             )
         except Exception as exc:
-            messagebox.showerror("Session error", str(exc))
+            show_error(self, "Session error", str(exc))
             return
 
         camera_index = int(self.app.services.settings.get("camera_index", "0"))
@@ -153,7 +154,7 @@ class ScannerPage(PageFrame):
             self.cap.release()
             self.cap = None
             self.session_id = None
-            messagebox.showerror("Camera error", "No webcam was found or the camera is busy.")
+            show_error(self, "Camera error", "No webcam was found or the camera is busy.")
             return
 
         expected_dim = self.app.services.face.embedding_dimension
@@ -177,7 +178,7 @@ class ScannerPage(PageFrame):
 
     def end_session(self) -> None:
         if self.session_id is None:
-            messagebox.showinfo("No active session", "Start an attendance session first.")
+            show_info(self, "No active session", "Start an attendance session first.")
             return
         self.running = False
         if self.cap is not None:

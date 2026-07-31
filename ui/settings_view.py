@@ -1,11 +1,12 @@
 from __future__ import annotations
 
 import tkinter as tk
-from tkinter import filedialog, messagebox
+from tkinter import filedialog
 
 import customtkinter as ctk
 
 from ui.base import PageFrame
+from ui.dialogs import ask_confirm, show_error, show_info
 
 
 class SettingsPage(PageFrame):
@@ -58,6 +59,7 @@ class SettingsPage(PageFrame):
 
         button_bar = ctk.CTkFrame(self.form, fg_color="transparent")
         button_bar.grid(row=len(fields) + 1, column=0, columnspan=3, sticky="ew", padx=18, pady=(20, 10))
+
         ctk.CTkButton(button_bar, text="Save Settings", command=self._save).pack(side="left", padx=6)
         ctk.CTkButton(button_bar, text="Backup Database", command=self._backup).pack(side="left", padx=6)
         ctk.CTkButton(button_bar, text="Restore Database", command=self._restore).pack(side="left", padx=6)
@@ -89,7 +91,7 @@ class SettingsPage(PageFrame):
             self.app.services.face.update_threshold(float(values.get("confidence_threshold", "0.72") or "0.72"))
             self.app.apply_theme(values.get("theme_mode", "dark"))
         except Exception as exc:
-            messagebox.showerror("Save failed", str(exc))
+            show_error(self, "Save failed", str(exc))
             return
         self.status_label.configure(text="Settings saved successfully.")
 
@@ -102,7 +104,7 @@ class SettingsPage(PageFrame):
         if not destination:
             return
         self.app.services.settings.backup_database(destination)
-        messagebox.showinfo("Backup complete", "Database backup created successfully.")
+        show_info(self, "Backup complete", "Database backup created successfully.")
 
     def _restore(self) -> None:
         source = filedialog.askopenfilename(
@@ -111,7 +113,8 @@ class SettingsPage(PageFrame):
         )
         if not source:
             return
-        if not messagebox.askyesno("Restore database", "This will replace the current database. Continue?"):
+        if not ask_confirm(self, "Restore database", "This will replace the current database. Continue?"):
             return
         self.app.services.settings.restore_database(source)
-        messagebox.showinfo("Restore complete", "Database restored. Restart the app to refresh all pages.")
+        show_info(self, "Restore complete", "Database restored. Restart the app to refresh all pages.")
+

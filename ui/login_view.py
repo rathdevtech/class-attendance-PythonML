@@ -1,8 +1,8 @@
 from __future__ import annotations
 
-from tkinter import messagebox
-
 import customtkinter as ctk
+
+from ui.dialogs import show_error, show_warning
 
 
 class LoginFrame(ctk.CTkFrame):
@@ -54,12 +54,13 @@ class LoginFrame(ctk.CTkFrame):
         username = self.username_entry.get().strip()
         password = self.password_entry.get()
         if not username or not password:
-            messagebox.showwarning("Missing fields", "Please enter both username and password.")
+            show_warning(self, "Missing fields", "Please enter both username and password.")
             return
 
         user = self.app.services.auth.login(username, password)
         if user is None:
-            messagebox.showerror("Login failed", "Invalid username or password.")
+            show_error(self, "Login failed", "Invalid username or password.")
             return
 
         self.app.on_login_success(user)
+

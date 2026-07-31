@@ -2,12 +2,14 @@ from __future__ import annotations
 
 from datetime import datetime
 import tkinter as tk
-from tkinter import filedialog, messagebox
+from tkinter import filedialog
 
 import customtkinter as ctk
 
 from ui.base import PageFrame
+from ui.dialogs import show_error, show_info
 from ui.widgets import DataTable
+
 
 
 class ReportsPage(PageFrame):
@@ -135,7 +137,8 @@ class ReportsPage(PageFrame):
                     logo_path=settings.get("school_logo", ""),
                 )
         except Exception as exc:
-            messagebox.showerror("Export failed", str(exc))
+            show_error(self, "Export failed", str(exc))
             return
 
-        messagebox.showinfo("Export complete", f"Exported {count} attendance records.")
+        show_info(self, "Export complete", f"Exported {count} attendance records.")
+

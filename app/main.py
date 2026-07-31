@@ -1,7 +1,14 @@
 from __future__ import annotations
 
 import logging
+import sys
 from dataclasses import dataclass
+from pathlib import Path
+
+# Add project root to sys.path so running 'python app/main.py' directly works
+project_root = Path(__file__).resolve().parent.parent
+if str(project_root) not in sys.path:
+    sys.path.insert(0, str(project_root))
 
 import customtkinter as ctk
 
@@ -99,3 +106,7 @@ class AttendanceDesktopApp(ctk.CTk):
 def run() -> None:
     app = AttendanceDesktopApp()
     app.mainloop()
+
+
+if __name__ == "__main__":
+    run()

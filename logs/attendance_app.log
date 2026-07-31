@@ -276,3 +276,50 @@ Traceback (most recent call last):
     self.active_view.cleanup()
     ^^^^^^^^^^^^^^^^^^^^^^^^
 AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-07-30 23:06:41,320 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-30 23:06:47,147 [INFO] app.main: User admin logged in with role Admin
+2026-07-30 23:06:48,002 [ERROR] app.main: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\USer\OneDrive\Desktop\class-attendance-PythonML\app\main.py", line 91, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-07-30 23:07:48,666 [INFO] app.main: User logged out
+2026-07-30 23:09:56,587 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:03:53,699 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:03:55,772 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:03:56,161 [ERROR] __main__: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\USer\OneDrive\Desktop\class-attendance-PythonML\app\main.py", line 98, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-07-31 22:11:02,570 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:11:06,160 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:11:08,363 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:13:48,405 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:13:52,341 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:14:26,566 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:14:27,712 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:14:54,476 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:17:00,236 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:17:01,481 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:17:01,732 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:17:01,979 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:17:23,457 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:19:36,013 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:19:39,166 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:19:39,520 [ERROR] __main__: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\USer\OneDrive\Desktop\class-attendance-PythonML\app\main.py", line 98, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'
+2026-07-31 22:24:42,053 [INFO] services.face_service: InsightFace unavailable, using OpenCV fallback engine: No module named 'insightface'
+2026-07-31 22:24:45,804 [INFO] __main__: User admin logged in with role Admin
+2026-07-31 22:24:46,164 [ERROR] __main__: Error during view cleanup
+Traceback (most recent call last):
+  File "c:\Users\USer\OneDrive\Desktop\class-attendance-PythonML\app\main.py", line 98, in _swap_view
+    self.active_view.cleanup()
+    ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'LoginFrame' object has no attribute 'cleanup'

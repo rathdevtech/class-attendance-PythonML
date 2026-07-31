@@ -3,13 +3,15 @@ from __future__ import annotations
 import os
 from pathlib import Path
 import tkinter as tk
-from tkinter import filedialog, messagebox
+from tkinter import filedialog
 
 import customtkinter as ctk
 import numpy as np
 
 from ui.base import PageFrame
+from ui.dialogs import ask_confirm, show_error, show_info, show_warning
 from ui.widgets import DataTable
+
 
 
 class StudentsPage(PageFrame):
@@ -161,7 +163,7 @@ class StudentsPage(PageFrame):
         ctk.CTkButton(actions_card, text="Upload Face Images", height=38, command=self._upload_face_images).grid(
             row=3, column=1, padx=(8, 18), pady=6, sticky="ew"
         )
-        ctk.CTkButton(actions_card, text="Capture Face Images", height=38, command=self._capture_face_images).grid(
+        ctk.CTkButton(actions_card, text="Capture Face Images", height=38, command=self._capture_camera).grid(
             row=4, column=0, padx=(18, 8), pady=6, sticky="ew"
         )
         ctk.CTkButton(
@@ -336,13 +338,13 @@ class StudentsPage(PageFrame):
 
     def _save_student(self) -> None:
         payload = {field: variable.get().strip() for field, variable in self.variables.items()}
-        if not payload["student_id"] or not payload["full_name"]:
-            messagebox.showwarning("Missing fields", "Student ID and Full Name are required.")
+        if not payload.get("student_id") or not payload.get("full_name"):
+            show_warning(self, "Missing fields", "Student ID and Full Name are required.")
             return
         try:
             student_id = self.app.services.students.save_student(payload, self.selected_student_db_id)
         except Exception as exc:
-            messagebox.showerror("Save failed", str(exc))
+            show_error(self, "Save failed", str(exc))
             return
 
         self.selected_student_db_id = student_id
@@ -370,9 +372,9 @@ class StudentsPage(PageFrame):
 
     def _delete_student(self) -> None:
         if self.selected_student_db_id is None:
-            messagebox.showinfo("Select a student", "Choose a student from the table first.")
+            show_info(self, "Select a student", "Choose a student from the table first.")
             return
-        if not messagebox.askyesno("Delete student", "Delete the selected student and all face images?"):
+        if not ask_confirm(self, "Delete student", "Delete the selected student and all face images?"):
             return
         self.app.services.students.delete_student(self.selected_student_db_id)
         self._clear_form()
@@ -380,7 +382,7 @@ class StudentsPage(PageFrame):
 
     def _upload_face_images(self) -> None:
         if self.selected_student_db_id is None:
-            messagebox.showinfo("Save first", "Please save the student profile before adding face images.")
+            show_info(self, "Save first", "Please save the student profile before adding face images.")
             return
 
         paths = filedialog.askopenfilenames(
@@ -398,27 +400,24 @@ class StudentsPage(PageFrame):
         samples, errors = self.app.services.face.prepare_face_samples(list(paths), embeddings)
         if samples:
             added = self.app.services.students.add_face_samples(self.selected_student_db_id, samples)
-            status = f"Added {added} face images successfully."
-            if added < 5:
-                status += " Recommended minimum: 5 images per student."
+            status = f"Added {added} valid face images."
+            if errors:
+                status += f" {len(errors)} files were skipped (unreadable, duplicates, or no clear face detected)."
             self.status_label.configure(text=status)
-        if errors:
-            messagebox.showwarning("Some images were skipped", "\n".join(errors[:8]))
-        self.refresh()
+            self.refresh()
+        else:
+            show_warning(self, "No valid faces", "No usable faces were detected in the selected images.")
 
-    def _capture_face_images(self) -> None:
+    def _capture_camera(self) -> None:
         if self.selected_student_db_id is None:
-            messagebox.showinfo("Save first", "Please save the student profile before capturing face images.")
+            show_info(self, "Save first", "Please save the student profile before taking face photos.")
             return
 
-        messagebox.showinfo(
-            "Capture instructions",
-            "A webcam window will open.\nPress C to capture a detected face.\nPress Esc to cancel.",
+        samples = self.app.services.face.capture_samples_from_camera(
+            camera_index=int(self.app.services.settings.get("camera_index", "0") or "0")
         )
-        camera_index = int(self.app.services.settings.get("camera_index", "0"))
-        samples, error = self.app.services.face.capture_faces_from_camera(camera_index, target_count=5)
-        if error:
-            messagebox.showwarning("Capture ended", error)
+        if not samples:
+            self.status_label.configure(text="Capture cancelled or no face detected.")
             return
 
         other_embeddings = [
@@ -435,7 +434,7 @@ class StudentsPage(PageFrame):
                 continue
             accepted.append(sample)
         if not accepted:
-            messagebox.showwarning("Duplicate faces", "All captured faces looked like existing registrations.")
+            show_warning(self, "Duplicate faces", "All captured faces looked like existing registrations.")
             return
 
         self.app.services.students.add_face_samples(self.selected_student_db_id, accepted)
